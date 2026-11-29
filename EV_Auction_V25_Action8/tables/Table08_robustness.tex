@@ -1,0 +1,28 @@
+\begin{table*}[!t]
+\caption{Performance under alternative physical configurations and demand profiles.}
+\label{tab:robustness}
+\centering\small
+\begin{tabular}{llrrrr}
+\hline Group & Configuration & Price & Margin & Served (\%) & Energy met (\%) \\ \hline
+Reference & Base case & 0.535 & 0.232 & 76.1 & 74.5 \\
+Fixed total capacity & 2 stations & 0.595 & 0.270 & 81.4 & 80.3 \\
+ & 4 stations & 0.508 & 0.183 & 76.1 & 74.2 \\
+ & 8 stations & 0.509 & 0.184 & 66.5 & 64.0 \\
+ & 16 stations & 0.350 & 0.025 & 25.0 & 17.5 \\
+Scaled market & 2 stations & 0.664 & 0.339 & 51.5 & 50.0 \\
+ & 4 stations & 0.498 & 0.173 & 51.5 & 49.9 \\
+ & 8 stations & 0.438 & 0.113 & 51.5 & 50.0 \\
+ & 16 stations & 0.411 & 0.086 & 50.8 & 49.5 \\
+Multiple EVs & 2 EVs/h & 0.539 & 0.233 & 48.7 & 47.4 \\
+ & 3 EVs/h & 0.607 & 0.293 & 36.8 & 35.5 \\
+ & 5 EVs/h & 0.750 & 0.432 & 24.5 & 22.4 \\
+Heterogeneity & Equal costs & 0.514 & 0.189 & 75.5 & 73.7 \\
+ & Wider cost spread & 0.546 & 0.265 & 76.0 & 74.5 \\
+ & Unequal BESS & 0.577 & 0.260 & 75.9 & 74.5 \\
+ & Shifted PV profiles & 0.576 & 0.272 & 81.9 & 80.4 \\
+ & Cloudy profiles & 0.565 & 0.256 & 65.4 & 63.4 \\
+ & Mixed EV capacity & 0.509 & 0.204 & 96.0 & 94.7 \\
+ & Mixed capacity, 3 EVs/h & 0.538 & 0.232 & 48.7 & 46.2 \\
+\hline\end{tabular}
+\par\smallskip\footnotesize Prices and margins are in USD/kWh. Results are means over 30 seeds. Fixed total capacity: 140 kW PV, 400 kWh BESS, one EV/h. Scaled market: 35 kW PV and 100 kWh BESS per station, one EV/h per two stations. Both station-count series use equal costs of 0.325 USD/kWh. All remaining scenarios vary the indicated base-case parameter(s). Prices and margins are conditional on successful sales.
+\end{table*}

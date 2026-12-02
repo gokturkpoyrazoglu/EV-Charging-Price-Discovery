@@ -1,0 +1,1 @@
+PASS: all 30 anchor Q tables (4 per seed) reconstructed from rewards/visits; all recorded evaluation actions and financial/physical traces checked.

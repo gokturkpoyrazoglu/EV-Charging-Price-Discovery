@@ -1,0 +1,59 @@
+
+>>> plots/base/rebuild_figures.py
+Selected 462
+Done 6 figures, 3 formats each
+
+>>> plots/additional/build_figures.py
+Generated 2 figures (PNG/PDF/SVG), 1 table (CSV/LaTeX), audit data. No simulations rerun.
+
+>>> tariff/figures.py
+
+>>> fixed_demand/plot_fixed_demand.py
+
+>>> verify.py
+PASS simulation engine SHA-256 matches all three source archives
+PASS results/seed_metrics.csv: 810 rows
+PASS results/sellers.csv: 3,240 rows
+PASS results/strata.csv: 4,050 rows
+PASS results/summary.csv: 729 rows
+PASS results/paired_contrasts.csv: 253 rows
+PASS results/seller_summary.csv: 108 rows
+PASS results/feasible_strata_summary.csv: 135 rows
+PASS results/anchor_learning_by_episode.csv: 600 rows
+PASS results/anchor_evaluation_actions.csv: 1,740 rows
+PASS results/hourly_energy_profiles.csv: 8,640 rows
+PASS results/transaction_margins.csv.gz: 203,947 rows
+PASS results/transition_metrics.csv: 450 rows
+PASS results/transition_seed_metrics.csv: 60 rows
+PASS results/transition_summary.csv: 15 rows
+PASS results/transition_contrasts.csv: 14 rows
+PASS results/transition_sellers.csv: 240 rows
+PASS results/transition_strata.csv: 300 rows
+PASS fixed_demand/seed_metrics.csv: 120 rows
+PASS fixed_demand/seller_metrics.csv: 900 rows
+PASS fixed_demand/feasibility_strata.csv: 1,020 rows
+PASS fixed_demand/metric_summary.csv: 196 rows
+PASS tariff/data/seed_metrics.csv: 120 rows
+PASS tariff/data/sellers.csv: 480 rows
+PASS tariff/data/hourly_energy_profiles.csv: 11,520 rows
+PASS tariff/data/lock_audit.csv: 60 rows
+PASS tariff/data/paired_contrasts.csv: 27 rows
+PASS tariff/data/all_metric_means.csv: 4 rows
+PASS tariff/data/fig06_24h_values.csv: 3 rows
+PASS tariff/data/fig07_24h_values.csv: 8 rows
+PASS tariff/data/seller_summary.csv: 16 rows
+PASS plots/base/audit/all_seed_mean_rolling50.csv: 5,000 rows
+PASS plots/base/audit/fig08_values.csv: 96 rows
+PASS plots/base/audit/fig09_values.csv: 4 rows
+PASS plots/base/audit/fig10_boxplot_statistics.csv: 3 rows
+PASS plots/base/audit/fig11_boxplot_statistics.csv: 4 rows
+PASS plots/additional/audit/fig12_values.csv: 96 rows
+PASS plots/additional/audit/fig13_feasible_values.csv: 4 rows
+PASS plots/additional/audit/fig13_scarcity_values.csv: 48 rows
+PASS plots/base/audit/seed462_hourly_offers.csv: 5,000 rows
+PASS plots/base/audit/seed462_rolling50.csv: 5,000 rows
+PASS plots/base/audit/seed_selection.csv: 30 rows
+PASS plots/additional/tables/Table07_cost_floor.csv: 3 rows
+PASS all archived numerical comparisons
+
+All simulation figures and Table 7 are available.

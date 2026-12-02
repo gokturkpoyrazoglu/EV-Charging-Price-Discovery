@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these simulation code and results, please cite the accompanying manuscript."
+title: "Price Discovery through Transaction-Level Competition in Energy-Constrained EV Charging Markets: Simulation Code and Results"
+type: software
+authors:
+  - family-names: Poyrazoglu
+    given-names: Gokturk
+  - family-names: Namli
+    given-names: Halil Hilmi
+version: "1.0.0"
+repository-code: "https://github.com/gokturkpoyrazoglu/EV-Charging-Price-Discovery"

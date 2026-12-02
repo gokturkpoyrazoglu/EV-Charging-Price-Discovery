@@ -1,0 +1,4 @@
+proposed
+minimum_cost
+posted_4h
+posted_24h

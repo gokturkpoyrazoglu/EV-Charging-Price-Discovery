@@ -1,0 +1,4 @@
+fixed_demand_2 {'weighted_price': 0.6639061860295264, 'margin': 0.33890618602952605, 'service_rate': 0.5154666666666666, 'fulfillment': 0.49977146580045556, 'mean_feasible': 0.9118666666666666}
+fixed_demand_4 {'weighted_price': 0.5076437908311432, 'margin': 0.1826437908311432, 'service_rate': 0.7608333333333335, 'fulfillment': 0.741556397439368, 'mean_feasible': 2.4926666666666666}
+fixed_demand_8 {'weighted_price': 0.3695910769851097, 'margin': 0.04459107698510969, 'service_rate': 0.9999333333333333, 'fulfillment': 0.9999130422899083, 'mean_feasible': 6.7326}
+fixed_demand_16 {'weighted_price': 0.3499999999999998, 'margin': 0.02499999999999997, 'service_rate': 1.0, 'fulfillment': 1.0, 'mean_feasible': 15.335666666666667}

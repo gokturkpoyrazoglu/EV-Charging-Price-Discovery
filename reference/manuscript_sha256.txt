@@ -1,0 +1,2 @@
+a19ee62c0a2bcba01ea48f795249b1744528e8be15d8b28ddf84536487116f7e  access.tex
+Source: Price_Discovery_through_Transaction_Level_Competition_in_Energy_Constrained_EV_Charging_Markets__1_.zip
